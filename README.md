@@ -720,4 +720,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/MrRao117/DSA-Practice/tree/master/0322-coin-change) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
