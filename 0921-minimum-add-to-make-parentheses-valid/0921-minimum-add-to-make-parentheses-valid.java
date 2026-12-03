@@ -6,31 +6,37 @@ class Solution {
             // open bracket then insert
             if(ch=='('){
                 st.push(ch);
-                addition++;
+                // addition++;
             }
             //close bracket
             else{
-                // stack is empty
-                if(st.size()<1){
-                    st.push(ch);
+                if(st.isEmpty()){
                     addition++;
                 }
-
-                //top is open bracket then pop
-                else if(st.peek()=='('){
-                    st.pop();
-                    addition--;
-                }
-
-                //top is either empty or closed bracket
                 else{
-                    st.push(ch);
-                    addition++;
+                    st.pop();
                 }
+                // stack is empty
+                // if(st.size()<1){
+                //     st.push(ch);
+                //     addition++;
+                // }
+
+                // //top is open bracket then pop
+                // else if(st.peek()=='('){
+                //     st.pop();
+                //     addition--;
+                // }
+
+                // //top is either empty or closed bracket
+                // else{
+                //     st.push(ch);
+                //     addition++;
+                // }
                 
             }
         }
 
-        return addition;
+        return addition+st.size();
     }
 }
