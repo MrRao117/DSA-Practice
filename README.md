@@ -341,6 +341,7 @@
 | [0032-longest-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/MrRao117/DSA-Practice/tree/master/0043-multiply-strings) |
 | [0065-valid-number](https://github.com/MrRao117/DSA-Practice/tree/master/0065-valid-number) |
+| [0071-simplify-path](https://github.com/MrRao117/DSA-Practice/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/MrRao117/DSA-Practice/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/MrRao117/DSA-Practice/tree/master/0168-excel-sheet-column-title) |
 | [0179-largest-number](https://github.com/MrRao117/DSA-Practice/tree/master/0179-largest-number) |
@@ -551,6 +552,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/MrRao117/DSA-Practice/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/MrRao117/DSA-Practice/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
