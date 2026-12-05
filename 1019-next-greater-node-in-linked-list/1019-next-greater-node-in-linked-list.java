@@ -10,30 +10,22 @@
  */
 class Solution {
     public int[] nextLargerNodes(ListNode head) {
+        ListNode temp = head;
         List<Integer> list = new ArrayList<>();
-        ListNode tail = head;
-        while(tail!=null){
-            list.add(tail.val);
-            tail = tail.next;
+        while(temp!=null){
+            list.add(temp.val);
+            temp = temp.next;
         }
         int n = list.size();
         int[] ans = new int[n];
-        for(int i=0; i<n ; i++){
-            int max = list.get(i);
-            for(int j=i+1; j<n; j++) {
-                if(max<list.get(j)) {
-                    max=list.get(j);
-                    break;
-                }
+        Deque<Integer> st = new ArrayDeque<>();
+        for(int i=0; i<n; i++){
+            while(!st.isEmpty() && list.get(i)>list.get(st.peek())){
+                int previous = st.pop();
+                ans[previous] = list.get(i);
             }
-            if(max==list.get(i)){
-                ans[i] = 0;
-            }
-            else{
-                ans[i] = max;
-            }
+            st.push(i);
         }
-        return ans;
-
+        return ans; 
     }
 }
