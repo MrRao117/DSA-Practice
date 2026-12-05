@@ -347,6 +347,7 @@
 | [0179-largest-number](https://github.com/MrRao117/DSA-Practice/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/MrRao117/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
+| [0394-decode-string](https://github.com/MrRao117/DSA-Practice/tree/master/0394-decode-string) |
 | [0539-minimum-time-difference](https://github.com/MrRao117/DSA-Practice/tree/master/0539-minimum-time-difference) |
 | [0556-next-greater-element-iii](https://github.com/MrRao117/DSA-Practice/tree/master/0556-next-greater-element-iii) |
 | [0680-valid-palindrome-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
@@ -556,6 +557,7 @@
 | [0143-reorder-list](https://github.com/MrRao117/DSA-Practice/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
+| [0394-decode-string](https://github.com/MrRao117/DSA-Practice/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MrRao117/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/1019-next-greater-node-in-linked-list) |
@@ -586,6 +588,7 @@
 | [0143-reorder-list](https://github.com/MrRao117/DSA-Practice/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/MrRao117/DSA-Practice/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/MrRao117/DSA-Practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/MrRao117/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/MrRao117/DSA-Practice/tree/master/1545-find-kth-bit-in-nth-binary-string) |
