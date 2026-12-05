@@ -561,6 +561,7 @@
 | [0394-decode-string](https://github.com/MrRao117/DSA-Practice/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0739-daily-temperatures](https://github.com/MrRao117/DSA-Practice/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MrRao117/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MrRao117/DSA-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -576,6 +577,7 @@
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/MrRao117/DSA-Practice/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/1019-next-greater-node-in-linked-list) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/MrRao117/DSA-Practice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Enumeration
@@ -742,4 +744,12 @@
 | [0020-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MrRao117/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
