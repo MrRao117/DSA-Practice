@@ -199,6 +199,7 @@
 | [0055-jump-game](https://github.com/MrRao117/DSA-Practice/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/MrRao117/DSA-Practice/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
+| [0402-remove-k-digits](https://github.com/MrRao117/DSA-Practice/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/MrRao117/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/MrRao117/DSA-Practice/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
@@ -349,6 +350,7 @@
 | [0242-valid-anagram](https://github.com/MrRao117/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/MrRao117/DSA-Practice/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/MrRao117/DSA-Practice/tree/master/0402-remove-k-digits) |
 | [0539-minimum-time-difference](https://github.com/MrRao117/DSA-Practice/tree/master/0539-minimum-time-difference) |
 | [0556-next-greater-element-iii](https://github.com/MrRao117/DSA-Practice/tree/master/0556-next-greater-element-iii) |
 | [0680-valid-palindrome-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0680-valid-palindrome-ii) |
@@ -559,6 +561,7 @@
 | [0234-palindrome-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/MrRao117/DSA-Practice/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/MrRao117/DSA-Practice/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0445-add-two-numbers-ii) |
 | [0739-daily-temperatures](https://github.com/MrRao117/DSA-Practice/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
@@ -576,6 +579,7 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
+| [0402-remove-k-digits](https://github.com/MrRao117/DSA-Practice/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/MrRao117/DSA-Practice/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
 | [1019-next-greater-node-in-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/1019-next-greater-node-in-linked-list) |
