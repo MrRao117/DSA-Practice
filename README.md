@@ -29,6 +29,7 @@
 | [0073-set-matrix-zeroes](https://github.com/MrRao117/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/MrRao117/DSA-Practice/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/MrRao117/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0090-subsets-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -562,6 +563,7 @@
 | [0020-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/MrRao117/DSA-Practice/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/MrRao117/DSA-Practice/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
@@ -585,6 +587,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/MrRao117/DSA-Practice/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/MrRao117/DSA-Practice/tree/master/0739-daily-temperatures) |
@@ -771,4 +774,8 @@
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
