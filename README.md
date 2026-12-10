@@ -31,6 +31,7 @@
 | [0078-subsets](https://github.com/MrRao117/DSA-Practice/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/MrRao117/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/MrRao117/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0090-subsets-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -133,6 +134,7 @@
 | [0054-spiral-matrix](https://github.com/MrRao117/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/MrRao117/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0085-maximal-rectangle](https://github.com/MrRao117/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0566-reshape-the-matrix](https://github.com/MrRao117/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/MrRao117/DSA-Practice/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/MrRao117/DSA-Practice/tree/master/0867-transpose-matrix) |
@@ -189,6 +191,7 @@
 | [0032-longest-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/MrRao117/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/MrRao117/DSA-Practice/tree/master/0055-jump-game) |
+| [0085-maximal-rectangle](https://github.com/MrRao117/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0198-house-robber](https://github.com/MrRao117/DSA-Practice/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/MrRao117/DSA-Practice/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/MrRao117/DSA-Practice/tree/master/0410-split-array-largest-sum) |
@@ -565,6 +568,7 @@
 | [0032-longest-valid-parentheses](https://github.com/MrRao117/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/MrRao117/DSA-Practice/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/MrRao117/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/MrRao117/DSA-Practice/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
@@ -589,6 +593,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/MrRao117/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/MrRao117/DSA-Practice/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/MrRao117/DSA-Practice/tree/master/0739-daily-temperatures) |
