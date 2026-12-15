@@ -1,22 +1,34 @@
 class MyStack {
     Queue<Integer> q1;
-    Queue<Integer> q2;
+    // Queue<Integer> q2;
     public MyStack() {
         q1 = new LinkedList<>();
-        q2 = new LinkedList<>();
+        // q2 = new LinkedList<>();
     }
     
     public void push(int x) {
-        //1. add element to q2
-        q2.offer(x);
-        //2. copy q1 to q2
-        while(!q1.isEmpty()){
-            q2.offer(q1.poll());
+        //1. add into queue
+        q1.offer(x);
+        //2. find number of elements to be popped
+        int n = q1.size()-1;
+        //3. pop and push back n elements
+        while(n>0){
+            q1.offer(q1.poll());
+            n--;
         }
-        //3. swap q1 and q2
-        Queue<Integer> temp = q1;
-        q1 = q2;
-        q2 = temp;
+
+
+
+        // //1. add element to q2
+        // q2.offer(x);
+        // //2. copy q1 to q2
+        // while(!q1.isEmpty()){
+        //     q2.offer(q1.poll());
+        // }
+        // //3. swap q1 and q2
+        // Queue<Integer> temp = q1;
+        // q1 = q2;
+        // q2 = temp;
     }
     
     public int pop() {
