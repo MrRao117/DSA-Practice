@@ -470,6 +470,7 @@
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/MrRao117/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 | [1499-max-value-of-equation](https://github.com/MrRao117/DSA-Practice/tree/master/1499-max-value-of-equation) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/MrRao117/DSA-Practice/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Sliding Window
@@ -573,6 +574,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/MrRao117/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/MrRao117/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/MrRao117/DSA-Practice/tree/master/0143-reorder-list) |
+| [0225-implement-stack-using-queues](https://github.com/MrRao117/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/MrRao117/DSA-Practice/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/MrRao117/DSA-Practice/tree/master/0394-decode-string) |
@@ -774,6 +776,7 @@
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/MrRao117/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
 ## Data Stream
