@@ -1,9 +1,9 @@
 class MyQueue {
-    Deque<Integer> st1;
-    Deque<Integer> st2;
+    Stack<Integer> st1;
+    Stack<Integer> st2;
     public MyQueue() {
-        st1 = new ArrayDeque<>();
-        st2 = new ArrayDeque<>();
+        st1=new Stack<>();
+        st2=new Stack<>();
     }
     
     public void push(int x) {
