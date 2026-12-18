@@ -472,6 +472,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/MrRao117/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/MrRao117/DSA-Practice/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/MrRao117/DSA-Practice/tree/master/0933-number-of-recent-calls) |
 | [1499-max-value-of-equation](https://github.com/MrRao117/DSA-Practice/tree/master/1499-max-value-of-equation) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/MrRao117/DSA-Practice/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Sliding Window
@@ -781,11 +782,13 @@
 | [0225-implement-stack-using-queues](https://github.com/MrRao117/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/MrRao117/DSA-Practice/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/MrRao117/DSA-Practice/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/MrRao117/DSA-Practice/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
