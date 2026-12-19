@@ -103,6 +103,7 @@
 | [1539-kth-missing-positive-number](https://github.com/MrRao117/DSA-Practice/tree/master/1539-kth-missing-positive-number) |
 | [1572-matrix-diagonal-sum](https://github.com/MrRao117/DSA-Practice/tree/master/1572-matrix-diagonal-sum) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/MrRao117/DSA-Practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1670-design-front-middle-back-queue](https://github.com/MrRao117/DSA-Practice/tree/master/1670-design-front-middle-back-queue) |
 | [1672-richest-customer-wealth](https://github.com/MrRao117/DSA-Practice/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/MrRao117/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1773-count-items-matching-a-rule](https://github.com/MrRao117/DSA-Practice/tree/master/1773-count-items-matching-a-rule) |
@@ -476,6 +477,7 @@
 | [0239-sliding-window-maximum](https://github.com/MrRao117/DSA-Practice/tree/master/0239-sliding-window-maximum) |
 | [0933-number-of-recent-calls](https://github.com/MrRao117/DSA-Practice/tree/master/0933-number-of-recent-calls) |
 | [1499-max-value-of-equation](https://github.com/MrRao117/DSA-Practice/tree/master/1499-max-value-of-equation) |
+| [1670-design-front-middle-back-queue](https://github.com/MrRao117/DSA-Practice/tree/master/1670-design-front-middle-back-queue) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/MrRao117/DSA-Practice/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Sliding Window
 |  |
@@ -742,6 +744,7 @@
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/MrRao117/DSA-Practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
 | [1669-merge-in-between-linked-lists](https://github.com/MrRao117/DSA-Practice/tree/master/1669-merge-in-between-linked-lists) |
+| [1670-design-front-middle-back-queue](https://github.com/MrRao117/DSA-Practice/tree/master/1670-design-front-middle-back-queue) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/MrRao117/DSA-Practice/tree/master/2074-reverse-nodes-in-even-length-groups) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/MrRao117/DSA-Practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -789,16 +792,19 @@
 | [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/MrRao117/DSA-Practice/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
+| [1670-design-front-middle-back-queue](https://github.com/MrRao117/DSA-Practice/tree/master/1670-design-front-middle-back-queue) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/MrRao117/DSA-Practice/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/MrRao117/DSA-Practice/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
+| [1670-design-front-middle-back-queue](https://github.com/MrRao117/DSA-Practice/tree/master/1670-design-front-middle-back-queue) |
 ## Doubly-Linked List
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/MrRao117/DSA-Practice/tree/master/1472-design-browser-history) |
+| [1670-design-front-middle-back-queue](https://github.com/MrRao117/DSA-Practice/tree/master/1670-design-front-middle-back-queue) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
