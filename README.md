@@ -249,6 +249,7 @@
 | [0066-plus-one](https://github.com/MrRao117/DSA-Practice/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/MrRao117/DSA-Practice/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/MrRao117/DSA-Practice/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/MrRao117/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/MrRao117/DSA-Practice/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/MrRao117/DSA-Practice/tree/master/0441-arranging-coins) |
 | [0445-add-two-numbers-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0445-add-two-numbers-ii) |
@@ -819,4 +820,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/MrRao117/DSA-Practice/tree/master/0037-sudoku-solver) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/MrRao117/DSA-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
