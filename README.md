@@ -772,6 +772,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/MrRao117/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0322-coin-change](https://github.com/MrRao117/DSA-Practice/tree/master/0322-coin-change) |
 | [0672-bulb-switcher-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 ## Knapsack Problem
@@ -830,5 +831,14 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/MrRao117/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
+## Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/MrRao117/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/MrRao117/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
