@@ -1,0 +1,36 @@
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+class Solution {
+    public int maxDepth(TreeNode root) {
+        if(root==null){
+            return 0;
+        }
+        int leftHeight = maxDepth(root.left)+1;
+        int rightHeight = maxDepth(root.right)+1;
+        return Math.max(leftHeight, rightHeight);
+    }
+    public int diameterOfBinaryTree(TreeNode root) {
+        //base case
+        if(root==null){
+            return 0;
+        }
+        //LST+ROOT+RST
+        int option1 = maxDepth(root.left)+maxDepth(root.right);
+        int option2 = diameterOfBinaryTree(root.left);
+        int option3 = diameterOfBinaryTree(root.right);
+        return Math.max(option1,Math.max(option2, option3));
+    }
+}
