@@ -258,6 +258,7 @@
 | [0539-minimum-time-difference](https://github.com/MrRao117/DSA-Practice/tree/master/0539-minimum-time-difference) |
 | [0556-next-greater-element-iii](https://github.com/MrRao117/DSA-Practice/tree/master/0556-next-greater-element-iii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MrRao117/DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0754-reach-a-number](https://github.com/MrRao117/DSA-Practice/tree/master/0754-reach-a-number) |
 | [0877-stone-game](https://github.com/MrRao117/DSA-Practice/tree/master/0877-stone-game) |
 | [0976-largest-perimeter-triangle](https://github.com/MrRao117/DSA-Practice/tree/master/0976-largest-perimeter-triangle) |
@@ -460,6 +461,7 @@
 | ------- |
 | [0078-subsets](https://github.com/MrRao117/DSA-Practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0090-subsets-ii) |
+| [0672-bulb-switcher-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/MrRao117/DSA-Practice/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MrRao117/DSA-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/MrRao117/DSA-Practice/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
@@ -771,6 +773,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/MrRao117/DSA-Practice/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -824,4 +827,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/MrRao117/DSA-Practice/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/MrRao117/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
